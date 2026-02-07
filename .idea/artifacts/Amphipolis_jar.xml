@@ -1,0 +1,8 @@
+<component name="ArtifactManager">
+  <artifact type="jar" name="Amphipolis:jar">
+    <output-path>$PROJECT_DIR$/</output-path>
+    <root id="archive" name="PhaseB_5494.jar">
+      <element id="module-output" name="PhaseB_5494" />
+    </root>
+  </artifact>
+</component>

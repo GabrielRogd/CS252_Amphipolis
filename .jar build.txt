@@ -1,0 +1,2 @@
+Open up IntelliJ, go to Build->Build Artifacts->Amphipolis:jar->Build
+:)
